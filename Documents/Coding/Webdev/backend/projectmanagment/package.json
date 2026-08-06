@@ -1,0 +1,23 @@
+{
+  "name": "projectmanagment",
+  "version": "1.0.0",
+  "description": "a project managment application part of backend , broder part of my whole webdev learning journey",
+  "keywords": [
+    "web",
+    "dev",
+    "course",
+    "backend",
+    "api",
+    "creation"
+  ],
+  "license": "ISC",
+  "author": "Vedant",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "devDependencies": {
+    "prettier": "3.9.6"
+  }
+}
